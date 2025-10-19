@@ -1,0 +1,40 @@
+p {
+    margin-right: 10px;
+    color: #0a2ff1;
+    background-color: #eff2ff;
+    font-size: 22.55pt;
+    display: inline;
+    font-family: "Poppins";
+}
+
+img {
+    width: 430px;
+    height: 303.79px;
+    margin: 8px 3px 5px 0px;
+}
+
+.imagenes {
+    border-bottom: 7px solid #3ffff3;
+    width: 1380px;
+}
+
+h1 {
+    font-family: "Poppins";
+    font-weight: bold;
+    font-size: 50pt;
+    color: #0a2ff1;
+}
+
+button {
+    font-family: "Poppins";
+    font-size: 22.55pt;
+    background-color: #8a9af1;
+    color: white;
+    border: none;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+button {
+    margin-top: 25px;
+}
